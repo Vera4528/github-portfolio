@@ -12,7 +12,7 @@ export default function Home() {
         <div className="relative flex h-[75vh] w-full max-w-5xl flex-col justify-center">
 
           <Image
-            src="/images/title.svg"
+            src="/github-portfolio/images/title.svg"
             alt="Welcome animation"
             fill
             priority
