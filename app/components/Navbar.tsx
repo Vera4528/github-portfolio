@@ -94,7 +94,7 @@ export default function Navbar() {
           >
             <li>
               <a
-                href="/"
+                href="/github-portfolio/"
                 className={`${styles.navLink} ${styles.active}`}
                 aria-current="page"
               >
