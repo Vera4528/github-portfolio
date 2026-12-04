@@ -29,7 +29,7 @@ export default function Navbar() {
       <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
 
         {/* Logo */}
-        <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse">
+        <a href="/github-portfolio/" className="flex items-center space-x-3 rtl:space-x-reverse">
           <img
             src="/github-portfolio/images/file.svg"
             className={styles.logo}
