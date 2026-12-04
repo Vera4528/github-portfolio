@@ -31,7 +31,7 @@ export default function Navbar() {
         {/* Logo */}
         <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse">
           <img
-            src="/images/file.svg"
+            src="/github-portfolio/images/file.svg"
             className={styles.logo}
             alt="Website Logo"
           />
@@ -103,13 +103,13 @@ export default function Navbar() {
             </li>
 
             <li>
-              <a href="/experiences" className={styles.navLink}>
+              <a href="/github-portfolio/experiences" className={styles.navLink}>
                 Experiences
               </a>
             </li>
 
             <li>
-              <a href="/projects" className={styles.navLink}>
+              <a href="/github-portfolio/projects" className={styles.navLink}>
                 Projects
               </a>
             </li>

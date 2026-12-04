@@ -55,7 +55,7 @@ export default function Home() {
             className="flex justify-center md:justify-end"
           >
             <Image
-              src="/images/picture.jpeg"
+              src="/github-portfolio/images/picture.jpeg"
               width={500}
               height={500}
               alt="Picture of myself"
@@ -70,7 +70,7 @@ export default function Home() {
       <section className="flex min-h-screen w-full items-center justify-center bg-white px-8 py-24 dark:bg-black">
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-16 md:grid-cols-2">
           <Image
-            src="/images/Technology.svg"
+            src="/github-portfolio/images/Technology.svg"
             width={500}
             height={500}
             alt="technology"
@@ -160,7 +160,7 @@ export default function Home() {
             className="flex justify-center md:justify-end"
           >
             <Image
-              src="/images/flower.JPG"
+              src="/github-portfolio/images/flower.JPG"
               width={500}
               height={500}
               alt="A photograph I took while exploring outdoors"

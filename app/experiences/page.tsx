@@ -51,7 +51,7 @@ export default function Experiences() {
       
           <div className="relative h-[300px] w-full overflow-hidden rounded-3xl border border-zinc-200/50 dark:border-zinc-800/50">
               <Image
-              src="/images/composition.svg"
+              src="/github-portfolio/images/composition.svg"
               alt="Projects banner"
               fill
               priority
